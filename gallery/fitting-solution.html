@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitting Solutions</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    color: #e2e8f0;
+    font-family: system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+}
+.hero { padding: 60px 0; text-align: center; }
+.title {
+    font-size: 3rem; font-weight: 800; color: #EC4899; letter-spacing: 2px;
+    text-shadow: 0 0 25px rgba(236, 72, 153, 0.2);
+}
+.subtitle { color: #94a3b8; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.item {
+    border-radius: 20px; overflow: hidden; position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,.5);
+    border: 1px solid rgba(236, 72, 153, 0.15);
+}
+.item:hover { box-shadow: 0 0 25px rgba(236, 72, 153, 0.35); border-color: #EC4899; }
+.item img { width: 100%; height: 100%; object-fit: cover; transition: .5s; }
+.item:hover img { transform: scale(1.08); }
+.large { grid-row: span 2; height: 420px; }
+.small { height: 200px; }
+.back {
+    color: #EC4899; text-decoration: none; border: 1px solid #EC4899;
+    padding: 8px 20px; border-radius: 30px; transition: 0.3s;
+}
+.back:hover { background: #EC4899; color: #0F172A; }
+@media(max-width:900px){ .gallery { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="hero">
+    <a class="back" href="../index.html">← Back to Services</a>
+    <h1 class="title">Fitting Solutions</h1>
+    <p class="subtitle">High-precision installations and secure structural hardware fixing</p>
+</div>
+<div class="container pb-5">
+    <div class="gallery">
+        <div class="item large"><img src="../img/Fitting.jpg"></div>
+        <div class="item small"><img src="../img/Fitting2.jpg"></div>
+        <div class="item small"><img src="../img/Fitting3.jpg"></div>
+    </div>
+</div>
+</body>
+</html>

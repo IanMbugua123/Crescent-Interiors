@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soundproofing Solutions</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body {
+    background: linear-gradient(135deg, #121214 0%, #1A1A1E 100%);
+    color: #e2e8f0;
+    font-family: system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+}
+.hero { padding: 60px 0; text-align: center; }
+.title {
+    font-size: 3rem; font-weight: 800; color: #D4AF37; letter-spacing: 2px;
+    text-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+}
+.subtitle { color: #94a3b8; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.item {
+    border-radius: 20px; overflow: hidden; position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,.5);
+    border: 1px solid rgba(212, 175, 55, 0.15);
+}
+.item:hover { box-shadow: 0 0 30px rgba(212, 175, 55, 0.25); border-color: #D4AF37; }
+.item img { width: 100%; height: 100%; object-fit: cover; transition: .5s; }
+.item:hover img { transform: scale(1.08); }
+.large { grid-row: span 2; height: 420px; }
+.small { height: 200px; }
+.back {
+    color: #D4AF37; text-decoration: none; border: 1px solid #D4AF37;
+    padding: 8px 20px; border-radius: 30px; transition: 0.3s;
+}
+.back:hover { background: #D4AF37; color: #121214; }
+@media(max-width:900px){ .gallery { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="hero">
+    <a class="back" href="../index.html">← Back to Services</a>
+    <h1 class="title">Soundproofing Solutions</h1>
+    <p class="subtitle">Professional acoustic isolation for studios & buildings</p>
+</div>
+<div class="container pb-5">
+    <div class="gallery">
+        <div class="item large"><img src="../img/SoundProofing.jpg"></div>
+        <div class="item small"><img src="../img/SoundProofing2.jpg"></div>
+        <div class="item small"><img src="../img/SoundProofing3.jpg"></div>
+    </div>
+</div>
+</body>
+</html>
