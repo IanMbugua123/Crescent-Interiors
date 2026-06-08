@@ -45,10 +45,32 @@ body {
 </div>
 <div class="container pb-5">
     <div class="gallery">
-        <div class="item large"><img src="../img/Cabinets.jpg"></div>
-        <div class="item small"><img src="../img/Cabinets2.jpg"></div>
-        <div class="item small"><img src="../img/Cabinets3.jpg"></div>
+
+        <div class="item large">
+            <a href="../img/Kitchen Cabinates.jpg" class="glightbox">
+                <img src="../img/Kitchen Cabinates.jpg" alt="Cabinets 1">
+            </a>
+        </div>
+
+        <div class="item small">
+            <a href="../img/Kitchen Cabinates (2).jpg" class="glightbox">
+                <img src="../img/Kitchen Cabinates (2).jpg" alt="Cabinets 2">
+            </a>
+        </div>
+
+        <div class="item small">
+            <a href="../img/cabinets/cabinets-3.jpeg" class="glightbox">
+                <img src="../img/cabinets/cabinets-3.jpeg" alt="Cabinets 3">
+            </a>
+        </div>
+
     </div>
 </div>
+
+<script>
+  const lightbox = GLightbox({
+    selector: '.glightbox'
+  });
+</script>
 </body>
 </html>
